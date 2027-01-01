@@ -5,3 +5,5 @@
 
 **AI Applications · Generative AI · Speech Recognition**<br>
 AI 应用 · 生成式 AI · 语音识别
+
+**平台 / Platforms**　Web · iOS · Windows
