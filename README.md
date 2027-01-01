@@ -1,23 +1,22 @@
 ![Cooper · Industrial software & real-time voice AI](banner.png)
 
-我是 Cooper，一名软件工程师和独立开发者。我做工业通信软件，也开发实时语音 AI 应用。
+## Hi, I'm Cooper 👋
 
-## 工业通信与诊断
+**Software Engineer · Independent Developer**
 
-**[DComEasy](https://github.com/Todayos/DComEasy)** 是我用 C# 和 .NET 开发的 Windows 开源工具。遇到 OPC DA 服务器能连上、点位却不刷新的情况，可以先检查 DCOM 权限和 RPC 通信，再对照实时趋势和采样记录排查。修改配置前可以预览变更，排查后可以导出报告。
+Focused on industrial software, real-time AI and full-stack development.<br>
+专注于工业软件、实时 AI 与全栈开发。
 
-[下载最新版](https://github.com/Todayos/DComEasy/releases/latest) · [观看演示](https://lifangti.chat/dcomeasy/) · [中文文档](https://github.com/Todayos/DComEasy/blob/main/README.zh-CN.md) · [English docs](https://github.com/Todayos/DComEasy#readme)
+### Tech Stack
 
-我也做过工业数据采集，用 OPC UA 和 Modbus RTU 读取设备数据，按点位映射整理后，通过 Kafka 分发给下游服务。
+<table>
+<tr><td><strong>Languages</strong></td><td><img src="icons/python.png" alt="Python" height="28"> <img src="icons/csharp.png" alt="C#" height="28"> <img src="icons/java.png" alt="Java" height="28"> <img src="icons/swift.png" alt="Swift" height="28"> <img src="icons/typescript.png" alt="TypeScript" height="28"></td></tr>
+<tr><td><strong>Backend</strong></td><td><img src="icons/dotnetcore.png" alt=".NET" height="28"> <img src="icons/django.png" alt="Django" height="28"> <img src="icons/mysql.png" alt="MySQL" height="28"> <img src="icons/redis.png" alt="Redis" height="28"> <img src="icons/apachekafka.png" alt="Kafka" height="28"></td></tr>
+<tr><td><strong>Frontend &amp; Mobile</strong></td><td><img src="icons/vuejs.png" alt="Vue" height="28"> <img src="icons/swiftui.png" alt="SwiftUI" height="28"></td></tr>
+<tr><td><strong>Industrial</strong></td><td><img src="icons/opc-da.png" alt="OPC DA" height="28"> <img src="icons/opc-ua.png" alt="OPC UA" height="28"> <img src="icons/modbus.png" alt="Modbus" height="28"></td></tr>
+<tr><td><strong>AI</strong></td><td><img src="icons/llm.png" alt="LLM" height="28"> <img src="icons/rag.png" alt="RAG" height="28"> <img src="icons/asr.png" alt="ASR" height="28"> <img src="icons/tts.png" alt="TTS" height="28"> <img src="icons/livekit.png" alt="LiveKit" height="28"></td></tr>
+</table>
 
-## 实时语音 AI
+### Open Source
 
-用户说完一句话，多久能听到回复？用户中途插话，上一段语音能否及时停下？这是我开发语音应用时最关注的两个问题。
-
-我用 Swift 和 LiveKit 处理 iOS 端的录音、传输和播放，在 Python 服务端串联语音活动检测、流式识别、对话生成和语音合成。为了找出等待时间花在哪里，我会分阶段测量延迟。
-
-## 工程与交付
-
-我用 Vue 和 Python 开发配套管理后台，处理权限、订单和运行数据。交付桌面软件时，我会把现场排查步骤整理成多语言文档，并为关键操作编写自动化测试。
-
-欢迎在 [DComEasy Issues](https://github.com/Todayos/DComEasy/issues) 交流 OPC DA 排障经验。贴日志前请隐去客户信息和内网地址。
+**[DComEasy](https://github.com/Todayos/DComEasy)** — OPC DA diagnostics and DCOM configuration toolkit for Windows.
