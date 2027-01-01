@@ -1,9 +1,5 @@
-![Cooper · Software Engineer & Independent Developer](banner.png?v=c5d6ba4)
-
-**Software Engineer · Independent Developer**<br>
-软件工程师 · 独立开发者
-
-**AI Applications · Generative AI · Speech Recognition**<br>
-AI 应用 · 生成式 AI · 语音识别
-
-**Web · iOS · Windows**
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./cooper-dark.png">
+  <source media="(prefers-color-scheme: light)" srcset="./cooper-light.png">
+  <img width="100%" src="./cooper-light.png" alt="Cooper — Software Engineer · Independent Developer / 软件工程师 · 独立开发者 — AI Applications · Generative AI · Speech Recognition / AI 应用 · 生成式 AI · 语音识别 — Web · iOS · Windows">
+</picture>
