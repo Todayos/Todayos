@@ -4,7 +4,7 @@
 
 **Independent Developer · AI & Industrial Software**
 
-探索人工智能与工业软件的结合，构建有实际价值的产品。
+我开发工业软件，也做实时语音 AI 应用。
 
 ### Building
 
