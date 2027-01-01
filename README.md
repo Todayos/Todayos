@@ -6,4 +6,5 @@
 **AI Applications · Generative AI · Speech Recognition**<br>
 AI 应用 · 生成式 AI · 语音识别
 
-**平台 / Platforms**　Web · iOS · Windows
+**I build apps for the web, iOS, and Windows.**<br>
+我开发 Web 应用、iOS 客户端和 Windows 桌面软件。
