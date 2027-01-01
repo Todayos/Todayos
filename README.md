@@ -3,5 +3,5 @@
 **Software Engineer · Independent Developer**<br>
 软件工程师 · 独立开发者
 
-**Artificial Intelligence · Industrial Software · Full-Stack Development**<br>
-人工智能 · 工业软件 · 全栈开发
+**Application Development · Generative AI · Speech Recognition**<br>
+应用开发 · 生成式 AI · 语音识别
